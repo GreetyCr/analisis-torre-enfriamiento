@@ -1,0 +1,53 @@
+============================================================
+DIMENSIONAMIENTO TORRE INDUSTRIAL 160 L/s
+============================================================
+Correlación cargada: Sh = 357.26 * (Gw/Ga)^1.2140
+Condiciones Diseño: T_dry=29.0°C, phi=70.0%, T_wb ≈ 24.4°C
+Carga Térmica: 159.68 kg/s de 40.0°C a 28.0°C
+Área Total Requerida (Gw=1.0): 159.68 m²
+Configuración: 5 celdas de 6.0x6.0 m
+Área Real: 180.00 m²
+Gw Real: 0.8871 kg/m²s
+
+Iterando Altura (Lz)...
+  Probando Lz = 1.00 m...
+[2025-12-03 16:08:09] [INFO] Iniciando simulación con malla 40x80
+[2025-12-03 16:08:09] [INFO] Condiciones: Ga=6.8787, Gw_i=0.8871, w_i=0.01765
+[2025-12-03 16:08:09] [INFO] Iniciando bisección (target Tw_out=301.15 K = 28.00 °C)
+[2025-12-03 16:08:14] [WARN]   GS NOT converged after 20000 iters, residuo=1.27e-02
+[2025-12-03 16:08:14] [INFO] Bisección 0: Me=1.00050, Tw_out=274.88 K (1.73°C), Error=-26.2688 K
+[2025-12-03 16:08:19] [WARN]   GS NOT converged after 20000 iters, residuo=1.13e-02
+[2025-12-03 16:08:19] [INFO] Bisección 1: Me=0.50075, Tw_out=274.73 K (1.58°C), Error=-26.4245 K
+[2025-12-03 16:08:24] [WARN]   GS NOT converged after 20000 iters, residuo=1.13e-02
+[2025-12-03 16:08:24] [INFO] Bisección 2: Me=0.25087, Tw_out=275.87 K (2.72°C), Error=-25.2761 K
+[2025-12-03 16:08:29] [WARN]   GS NOT converged after 20000 iters, residuo=1.07e-02
+[2025-12-03 16:08:29] [INFO] Bisección 3: Me=0.12594, Tw_out=276.58 K (3.43°C), Error=-24.5706 K
+[2025-12-03 16:08:34] [WARN]   GS NOT converged after 20000 iters, residuo=5.83e-03
+[2025-12-03 16:08:34] [INFO] Bisección 4: Me=0.06347, Tw_out=278.41 K (5.26°C), Error=-22.7444 K
+[2025-12-03 16:08:39] [WARN]   GS NOT converged after 20000 iters, residuo=8.66e-03
+[2025-12-03 16:08:39] [INFO] Bisección 5: Me=0.03223, Tw_out=277.75 K (4.60°C), Error=-23.4014 K
+[2025-12-03 16:08:44] [WARN]   GS NOT converged after 20000 iters, residuo=5.54e-03
+[2025-12-03 16:08:44] [INFO] Bisección 6: Me=0.01662, Tw_out=286.19 K (13.04°C), Error=-14.9634 K
+[2025-12-03 16:08:49] [WARN]   GS NOT converged after 20000 iters, residuo=1.12e-02
+[2025-12-03 16:08:49] [INFO] Bisección 7: Me=0.00881, Tw_out=298.15 K (25.00°C), Error=-2.9951 K
+[2025-12-03 16:08:49] [INFO]   GS converged at iter 1789, residuo=9.70e-06
+[2025-12-03 16:08:49] [INFO] Bisección 8: Me=0.00490, Tw_out=350.00 K (76.85°C), Error=48.8484 K
+[2025-12-03 16:08:54] [WARN]   GS NOT converged after 20000 iters, residuo=1.09e-02
+[2025-12-03 16:08:54] [INFO] Bisección 9: Me=0.00686, Tw_out=304.50 K (31.35°C), Error=3.3519 K
+[2025-12-03 16:08:59] [WARN]   GS NOT converged after 20000 iters, residuo=1.08e-02
+[2025-12-03 16:08:59] [INFO] Bisección 10: Me=0.00783, Tw_out=298.14 K (24.99°C), Error=-3.0084 K
+[2025-12-03 16:09:04] [WARN]   GS NOT converged after 20000 iters, residuo=1.14e-02
+[2025-12-03 16:09:04] [INFO] Bisección 11: Me=0.00734, Tw_out=296.93 K (23.78°C), Error=-4.2159 K
+[2025-12-03 16:09:09] [WARN]   GS NOT converged after 20000 iters, residuo=1.13e-02
+[2025-12-03 16:09:09] [INFO] Bisección 12: Me=0.00710, Tw_out=299.51 K (26.36°C), Error=-1.6364 K
+[2025-12-03 16:09:13] [WARN]   GS NOT converged after 20000 iters, residuo=1.14e-02
+[2025-12-03 16:09:13] [INFO] Bisección 13: Me=0.00698, Tw_out=302.94 K (29.79°C), Error=1.7908 K
+[2025-12-03 16:09:18] [WARN]   GS NOT converged after 20000 iters, residuo=1.12e-02
+[2025-12-03 16:09:18] [INFO] Bisección 14: Me=0.00704, Tw_out=301.43 K (28.28°C), Error=0.2845 K
+[2025-12-03 16:09:23] [WARN]   GS NOT converged after 20000 iters, residuo=9.91e-03
+[2025-12-03 16:09:23] [INFO] Bisección 15: Me=0.00707, Tw_out=300.14 K (26.99°C), Error=-1.0107 K
+[2025-12-03 16:09:28] [WARN]   GS NOT converged after 20000 iters, residuo=1.07e-02
+[2025-12-03 16:09:28] [INFO] Bisección 16: Me=0.00705, Tw_out=301.14 K (27.99°C), Error=-0.0107 K
+[2025-12-03 16:09:28] [SUCCESS] CONVERGIÓ: Me_xi=0.007055, Me_global=8.4874
+    -> Tw_out = 27.99 °C
+✅ CUMPLE con Lz = 1.00 m

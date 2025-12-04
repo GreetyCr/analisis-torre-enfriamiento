@@ -1,0 +1,71 @@
+[2025-12-02 16:05:35] [INFO] ============================================================
+[2025-12-02 16:05:35] [INFO] TEST CORRIDA 1 - OPTIMIZADO CON NUMBA
+[2025-12-02 16:05:35] [INFO] ============================================================
+[2025-12-02 16:05:35] [INFO] Creando solver...
+[2025-12-02 16:05:35] [INFO] 
+--- PRUEBA CON MALLA PEQUEÑA (10x20) ---
+[2025-12-02 16:05:35] [INFO] Iniciando simulación con malla 10x20
+[2025-12-02 16:05:36] [INFO] Condiciones: Ga=7.0501, Gw_i=0.4825, w_i=0.01365
+[2025-12-02 16:05:36] [INFO] Iniciando bisección (target Tw_out=300.15 K = 27.00 °C)
+[2025-12-02 16:05:37] [WARN]   GS NOT converged after 10000 iters, residuo=6.41e-02
+[2025-12-02 16:05:37] [INFO] Bisección 0: Me=1.00050, Tw_out=334.42 K (61.27°C), Error=34.2743 K
+[2025-12-02 16:05:37] [WARN]   GS NOT converged after 10000 iters, residuo=6.41e-02
+[2025-12-02 16:05:37] [INFO] Bisección 1: Me=1.50025, Tw_out=335.94 K (62.79°C), Error=35.7946 K
+[2025-12-02 16:05:37] [WARN]   GS NOT converged after 10000 iters, residuo=6.34e-02
+[2025-12-02 16:05:37] [INFO] Bisección 2: Me=1.75012, Tw_out=336.90 K (63.75°C), Error=36.7500 K
+[2025-12-02 16:05:37] [WARN]   GS NOT converged after 10000 iters, residuo=6.21e-02
+[2025-12-02 16:05:37] [INFO] Bisección 3: Me=1.87506, Tw_out=336.89 K (63.74°C), Error=36.7440 K
+[2025-12-02 16:05:37] [WARN]   GS NOT converged after 10000 iters, residuo=6.51e-02
+[2025-12-02 16:05:37] [INFO] Bisección 4: Me=1.93753, Tw_out=338.47 K (65.32°C), Error=38.3213 K
+[2025-12-02 16:05:37] [WARN]   GS NOT converged after 10000 iters, residuo=6.15e-02
+[2025-12-02 16:05:37] [INFO] Bisección 5: Me=1.96877, Tw_out=341.30 K (68.15°C), Error=41.1526 K
+[2025-12-02 16:05:38] [WARN]   GS NOT converged after 10000 iters, residuo=5.41e-02
+[2025-12-02 16:05:38] [INFO] Bisección 6: Me=1.98438, Tw_out=341.78 K (68.63°C), Error=41.6264 K
+[2025-12-02 16:05:38] [WARN]   GS NOT converged after 10000 iters, residuo=6.75e-02
+[2025-12-02 16:05:38] [INFO] Bisección 7: Me=1.99219, Tw_out=343.18 K (70.03°C), Error=43.0314 K
+[2025-12-02 16:05:38] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:38] [INFO] Bisección 8: Me=1.99610, Tw_out=344.08 K (70.93°C), Error=43.9268 K
+[2025-12-02 16:05:38] [WARN]   GS NOT converged after 10000 iters, residuo=6.39e-02
+[2025-12-02 16:05:38] [INFO] Bisección 9: Me=1.99805, Tw_out=345.05 K (71.90°C), Error=44.8986 K
+[2025-12-02 16:05:38] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:38] [INFO] Bisección 10: Me=1.99902, Tw_out=346.12 K (72.97°C), Error=45.9651 K
+[2025-12-02 16:05:38] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:38] [INFO] Bisección 11: Me=1.99951, Tw_out=347.35 K (74.20°C), Error=47.2014 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 12: Me=1.99976, Tw_out=349.13 K (75.98°C), Error=48.9822 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 13: Me=1.99988, Tw_out=349.11 K (75.96°C), Error=48.9597 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 14: Me=1.99994, Tw_out=349.47 K (76.32°C), Error=49.3169 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 15: Me=1.99997, Tw_out=349.46 K (76.31°C), Error=49.3133 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 16: Me=1.99998, Tw_out=349.92 K (76.77°C), Error=49.7745 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 17: Me=1.99999, Tw_out=349.77 K (76.62°C), Error=49.6151 K
+[2025-12-02 16:05:39] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:39] [INFO] Bisección 18: Me=2.00000, Tw_out=349.89 K (76.74°C), Error=49.7391 K
+[2025-12-02 16:05:40] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:40] [INFO] Bisección 19: Me=2.00000, Tw_out=349.99 K (76.84°C), Error=49.8365 K
+[2025-12-02 16:05:40] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:40] [INFO] Bisección 20: Me=2.00000, Tw_out=349.98 K (76.83°C), Error=49.8291 K
+[2025-12-02 16:05:40] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:40] [INFO] Bisección 21: Me=2.00000, Tw_out=349.99 K (76.84°C), Error=49.8367 K
+[2025-12-02 16:05:40] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:40] [INFO] Bisección 22: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8481 K
+[2025-12-02 16:05:40] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:40] [INFO] Bisección 23: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8489 K
+[2025-12-02 16:05:40] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:40] [INFO] Bisección 24: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8494 K
+[2025-12-02 16:05:41] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:41] [INFO] Bisección 25: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8496 K
+[2025-12-02 16:05:41] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:41] [INFO] Bisección 26: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8498 K
+[2025-12-02 16:05:41] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:41] [INFO] Bisección 27: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8498 K
+[2025-12-02 16:05:41] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:41] [INFO] Bisección 28: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8499 K
+[2025-12-02 16:05:41] [WARN]   GS NOT converged after 10000 iters, residuo=4.66e-02
+[2025-12-02 16:05:41] [INFO] Bisección 29: Me=2.00000, Tw_out=350.00 K (76.85°C), Error=49.8499 K
+[2025-12-02 16:05:41] [ERROR] Bisección NO convergió en 30 iteraciones
+[2025-12-02 16:05:41] [ERROR] ❌ Malla pequeña NO convergió
