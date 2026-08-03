@@ -30,7 +30,6 @@ Este documento justifica las decisiones técnicas de implementación, incluyendo
 - ❌ **Julia**: Ecosistema menos maduro para ingeniería térmica
 
 ### 2.2 Librerías Principales
-
 #### NumPy 1.x
 **Uso**: Operaciones vectorizadas, álgebra lineal, manejo de arrays 2D
 
